@@ -9,4 +9,4 @@ Automated directory listing of project documentation guides:
 - [security.md](./security.md)
 - [troubleshooting.md](./troubleshooting.md)
 
-_Updated: 2026-12-02T22:46:41.684Z_
+_Updated: 2026-12-04T02:01:32.656Z_
